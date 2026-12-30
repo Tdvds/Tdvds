@@ -9,7 +9,7 @@
 <p>I know how software gets built. Now I'm learning how to break it and secure it.</p>
 <p><strong>● Studying cybersecurity, building in public</strong></p>
 
-<p><a href="https://github.com/tdvds">GitHub</a></p>
+<p><a href="https://github.com/tdvds">GitHub</a> · <a href="mailto:tdvandesteenoven@tdvds.nl">tdvandesteenoven@tdvds.nl</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
 <img src="https://avatars.githubusercontent.com/u/77289575?v=4" width="180" alt="tdvds GitHub avatar" />
@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Background</h3><p>Cybersecurity student · Software development diploma · Python</p></td>
+<td width="33%" valign="top"><h3>Background</h3><p>Cybersecurity student · Software development diploma</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>74 contributions · 14 active days</p></td>
 </tr>
@@ -57,17 +57,16 @@
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/Tdvds/Tdvds">Tdvds</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Tdvds/Tdvds">Read the repository →</a></p>
+<h3><a href="https://github.com/Tdvds/Ozard">Ozard</a></h3>
+<p>My own onboarding services for my homelabs services</p>
+<p><a href="https://github.com/Tdvds/Ozard">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Tdvds/ozard">ozard</a></h3><p>Invites and onboarding for Jellyfin, Navidrome, Nextcloud and Immich</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Tdvds/john-malware">ozard</a></h3><p>my own personal "malware" i created for a school task</p><p><sub>Python · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/Tdvds/dm-table">dm-table</a></h3><p>Desktop D&amp;D virtual tabletop with a map forge and homebrew brewery (Python + PySide6)</p><p><sub>Python · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/Tdvds/Roadmap-Template">Roadmap-Template</a></h3><p>RoadMap builder template</p><p><sub>HTML · ⭐ 0</sub></p></td>
 </tr>
@@ -106,8 +105,6 @@
 <table width="100%">
 <tr>
 <td width="62%" valign="middle"><h2>Let’s talk security and software</h2><p>Open to security projects, useful software work, and teams I can learn from.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/tdvds">GitHub</a></td>
+<td width="38%" valign="middle" align="right"><a href="mailto:tdvandesteenoven@tdvds.nl">tdvandesteenoven@tdvds.nl</a><br /><a href="https://github.com/tdvds">GitHub</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>tdvds · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
